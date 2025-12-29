@@ -1,0 +1,3 @@
+# create  a vite project 
+# add tailwind css
+# add daisy ui text 

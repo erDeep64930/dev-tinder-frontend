@@ -15,3 +15,17 @@ body
    route =/connnection =>connection page
    
 
+
+   ++++++++++++++++++++++++
+
+   my basic understanding the flow of data 
+    mains.jsx---->app.jsx--->body.jsx
+
+    routing part has been added in the app.jsx
+
+    body.jsx part contain the layout of the project 
+
+ +++++++++++++++++++++++++++++++
+
+ 
+

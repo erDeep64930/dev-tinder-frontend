@@ -1,3 +1,17 @@
 # create  a vite project 
 # add tailwind css
 # add daisy ui text 
+# create a navbar separate jsx file
+# add react router dom
+
+
+componnet design 
+
+body 
+   navbar
+   route =/ =>feed
+   route =/login =>login page
+   route =/register =>register
+   route =/connnection =>connection page
+   
+
